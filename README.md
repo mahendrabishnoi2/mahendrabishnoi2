@@ -1,6 +1,6 @@
 Account age: **9** years
 
-Pushed **2135** commits
+Pushed **2131** commits
 
 Opened **52** issues
 
@@ -12,7 +12,7 @@ Received **17** stars
 
 Own **71** repositories
 
-Contributed to **9** public repositories
+Contributed to **8** public repositories
 
 Top 8 most used languages across your repositories:
 
