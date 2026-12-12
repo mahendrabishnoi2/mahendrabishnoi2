@@ -2,9 +2,9 @@ Account age: **9** years
 
 Pushed **2131** commits
 
-Opened **53** issues
+Opened **52** issues
 
-Submitted **946** pull requests
+Submitted **903** pull requests
 
 Reviewed **15** pull requests
 
