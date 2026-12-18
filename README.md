@@ -4,7 +4,7 @@ Pushed **2131** commits
 
 Opened **52** issues
 
-Submitted **903** pull requests
+Submitted **785** pull requests
 
 Reviewed **15** pull requests
 
